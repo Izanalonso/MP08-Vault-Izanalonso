@@ -2,7 +2,7 @@
 
 ---
 tags: [MP08, RA1, A2, conceptes, web, CMS]
-created: [DATA D'AVUI]
+created: [28/09/26]
 status: completat
 ---
 
@@ -57,19 +57,29 @@ status: completat
 
 ## Mapa Mental -- Arquitectura d'un CMS
 
-- CMS (ex: WordPress)
-  - Capa de presentació
-    - [element 1]
-    - [element 2]
-  - Capa lògica
-    - [element 1]
-    - [element 2]
-  - Capa de dades
-    - [element 1]
-    - [element 2]
-  - Infraestructura
-    - [element 1]
-    - [element 2]
+- # Mapa mental: Arquitectura d'un CMS
+
+- **CMS**
+  - **Capa de presentació**
+    - Interfície d'administració
+    - Plantilles i temes
+    - Pàgines web
+    - Formularis
+  - **Capa de lògica**
+    - Gestió d'usuaris
+    - Gestió de continguts
+    - Gestió de permisos
+    - Plugins i extensions
+  - **Capa de dades**
+    - Base de dades
+    - Taules
+    - Fitxers multimèdia
+    - Còpies de seguretat
+  - **Capa d'infraestructura**
+    - Servidor web
+    - Sistema operatiu
+    - Servidor de base de dades
+    - Connexió a Internet
 
 ## Tasca 3 · Taula comparativa amb IA
 
