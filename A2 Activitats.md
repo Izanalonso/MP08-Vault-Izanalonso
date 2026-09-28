@@ -26,22 +26,22 @@ status: completat
 >## Conceptes d'Aplicacions Web
 
 ### 1. URL
-Es l'adreça que serveix per trobar una pagina o un recurs a Internet. Per exemple, `https://www.google.com` es una URL.
+Es la adreça que serveix per trobar una pagina o un recurs a Internet. Per exemple, `https://www.google.com` es una URL.
 
 ### 2. HTTP/HTTPS
-Es un protocol que permet que el navegador i el servidor es comuniquin. HTTPS es la versio segura d'HTTP perque les dades estiguin xifrades.
+Es un protocol que fa que el navegador i el servidor es comuniquin. HTTPS es la versio segura d'HTTP perque les dades estiguin xifrades.
 
 ### 3. Servidor web
 Es un ordinador o programa que guarda i envia les pagines web quan un usuari les demana des del navegador.
 
 ### 4. CMS
-Es un sistema que permet crear i gestionar una pagina web sense haver de programar-ho tot manualment. Per exemple, WordPress.
+Es un sistema que permet crear i gestionar una pagina web sense haver de programar tot manualment, com per exemple, WordPress.
 
 ### 5. Base de dades
-Es un sistema on es guarda informacio de manera ordenada perque es pugui consultar, modificar o eliminar facilment. Per exemple, pot guardar els usuaris i contrasenyes d'una web.
+Es un sistema on es guarda informacio de manera ordenada perque es pugui consultar, modificar o eliminar facilment. com per exemple, pot guardar els usuaris i contrasenyes d'una web.
 
 ### 6. Client-servidor
-Es un model on el client, normalment el navegador, fa una peticio al servidor, i aquest li respon amb la informacio que ha demanat. Per exemple, quan entrem en una pagina web, el navegador demana la pagina al servidor i el servidor l'envia.
+Es un model on el client o navegador fa una peticio al servidor, i el servidor li respon amb la informacio que ha demanat, com per exemple, quan entrem en una pagina web, el navegador demana la pagina al servidor i el servidor l'envia.
 
 ## Tasca 2 · Mapa mental de l'arquitectura CMS
 
@@ -119,7 +119,7 @@ Es un model on el client, normalment el navegador, fa una peticio al servidor, i
 
 > [### Reflexió IA
 
-He revisat la resposta de la IA i he comprovat que la informacio sigui correcta i si hi havien alguns errors per part de la IA, per aixi corregirlos, pero ha tingut molts pocs errors en general, He afegit uns exemples reals per veure millor la diferencia que hi 
+He revisat la resposta de la IA i he comprovat que la informacio sigui correcta i si hi havien alguns errors per part de la IA, per aixi corregirlos, pero ha tingut molts pocs errors en general i finalment he afegit uns exemples reals per saber millor la diferencia que hi havia entre les webs estatiques i dinamiques.
 
 ## Tasca 4 · Diari d'aprenentatge
 

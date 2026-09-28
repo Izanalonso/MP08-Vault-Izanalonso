@@ -1,4 +1,3 @@
-06-Diari-Aprenentatge/[ANY-MES-DIA].md
+06-Diari-Aprenentatge/[2026/09/28].md
 
-Avui he après les diferències entre les webs estàtiques i dinàmiques, i alguns conceptes bàsics d'Aplicacions Web, el que m'ha costat més ha estat entendre les capes d'un CMS i com es relacionen entre elles, també he après a utilitzar Markdown per organitzar millor els meus apunts a Obsidian.
-
+En aquesta activitat he apres quines diferencies hi havien entre les webs estatiques i dinamiques, algunes coses de aplicacions web, utilitzar una mica el markdown, organitzar apunts a obsidian, i el que mes m'ha costat ha sigut entendre les capes de un CMS i com es relacionen entre elles.
