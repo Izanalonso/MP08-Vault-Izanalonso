@@ -80,21 +80,23 @@ status: completat
 
 ## Taula Comparativa (generada amb IA -- revisada per mi)
 
-Característica	Web Estàtica	Web Dinàmica
-Contingut	El contingut és fix i es mostra igual per a tots els usuaris.	El contingut es pot generar o modificar segons l'usuari, les dades o altres factors.
-Tecnologies habituals	HTML i CSS, amb JavaScript opcional.	HTML, CSS i JavaScript + llenguatges de servidor com PHP, Python, Java o Node.js.
-Base de dades	Normalment no necessita una base de dades.	Sovint utilitza una base de dades per emmagatzemar i consultar informació.
-Generació de pàgines	Les pàgines ja estan creades i el servidor les envia directament.	El servidor pot generar la pàgina en temps real a partir de dades o peticions de l'usuari.
-Interacció amb l'usuari	Limitada, tot i que JavaScript pot afegir interactivitat.	Més elevada: registres, inicis de sessió, compres, comentaris, cerques, etc.
-Actualització del contingut	Normalment cal modificar els fitxers manualment i tornar-los a publicar.	El contingut es pot actualitzar des d'un gestor o aplicació sense modificar directament cada pàgina.
-Rendiment	Generalment molt ràpida, ja que el servidor lliura fitxers preexistents.	Pot requerir més recursos perquè el servidor ha de processar les peticions.
-Complexitat	Més senzilla de desenvolupar i mantenir.	Més complexa perquè pot implicar servidor, bases de dades i lògica d'aplicació.
-Exemple real	Una pàgina personal o un lloc web corporatiu senzill format per fitxers HTML.	Amazon, on els productes, preus, cistella i compte d'usuari es generen a partir de dades.
-Altres exemples	Documentació publicada com a fitxers HTML o un portafolis personal senzill.	YouTube, Instagram o un campus virtual, on el contingut depèn de les dades i de l'usuari.
+| Característica | Web Estàtica | Web Dinàmica |
+|---|---|---|
+| **Contingut** | El contingut és fix i es mostra igual per a tots els usuaris. | El contingut es pot generar o modificar segons l'usuari, les dades o altres factors. |
+| **Tecnologies habituals** | HTML i CSS, amb JavaScript opcional. | HTML, CSS i JavaScript + llenguatges de servidor com PHP, Python, Java o Node.js. |
+| **Base de dades** | Normalment no necessita una base de dades. | Sovint utilitza una base de dades per emmagatzemar i consultar informació. |
+| **Generació de pàgines** | Les pàgines ja estan creades i el servidor les envia directament. | El servidor pot generar la pàgina en temps real a partir de dades o peticions de l'usuari. |
+| **Interacció amb l'usuari** | Limitada, tot i que JavaScript pot afegir interactivitat. | Més elevada: registres, inicis de sessió, compres, comentaris, cerques, etc. |
+| **Actualització del contingut** | Cal modificar els fitxers manualment i tornar-los a publicar. | El contingut es pot actualitzar des d'un gestor o aplicació. |
+| **Rendiment** | Generalment molt ràpida, ja que el servidor lliura fitxers preexistents. | Pot requerir més recursos perquè el servidor ha de processar les peticions. |
+| **Complexitat** | Més senzilla de desenvolupar i mantenir. | Més complexa perquè pot implicar servidor, bases de dades i lògica d'aplicació. |
+| **Exemple real** | Una pàgina personal o un lloc web corporatiu senzill format per fitxers HTML. | Amazon, on els productes, preus, cistella i compte d'usuari es generen a partir de dades. |
+| **Altres exemples** | Documentació HTML o un portafolis personal senzill. | YouTube, Instagram o un campus virtual. |
 
-> [!TIP] Reflexió IA
-> [escriu aquí què has revisat, corregit o afegit a la resposta de la
-> IA i per què]
+
+> [### Reflexió IA
+
+He revisat la resposta de la IA i he comprovat que la informació fos correcta. També he canviat algunes explicacions perquè fossin més fàcils d'entendre. He afegit exemples reals per veure millor la diferència entre una web estàtica i una dinàmica. Ho he fet perquè la taula quedés més clara i em servís per estudiar.
 
 ## Tasca 4 · Diari d'aprenentatge
 
