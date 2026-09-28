@@ -26,22 +26,22 @@ status: completat
 >## Conceptes d'Aplicacions Web
 
 ### 1. URL
-És l'adreça que serveix per trobar una pàgina o un recurs a Internet. Per exemple, `https://www.google.com` és una URL.
+Es l'adreça que serveix per trobar una pagina o un recurs a Internet. Per exemple, `https://www.google.com` es una URL.
 
 ### 2. HTTP/HTTPS
-És el protocol que permet que el navegador i el servidor es comuniquin. **HTTPS** és la versió segura d'HTTP perquè les dades viatgen xifrades.
+Es un protocol que permet que el navegador i el servidor es comuniquin. HTTPS es la versio segura d'HTTP perque les dades estiguin xifrades.
 
 ### 3. Servidor web
-És un ordinador o programa que guarda i envia les pàgines web quan un usuari les demana des del navegador.
+Es un ordinador o programa que guarda i envia les pagines web quan un usuari les demana des del navegador.
 
 ### 4. CMS
-És un sistema que permet crear i gestionar una pàgina web sense haver de programar-ho tot manualment. Un exemple és **WordPress**.
+Es un sistema que permet crear i gestionar una pagina web sense haver de programar-ho tot manualment. Per exemple, WordPress.
 
 ### 5. Base de dades
-És un sistema on es guarda informació de manera ordenada perquè es pugui consultar, modificar o eliminar fàcilment. Per exemple, pot guardar els usuaris i contrasenyes d'una web.
+Es un sistema on es guarda informacio de manera ordenada perque es pugui consultar, modificar o eliminar facilment. Per exemple, pot guardar els usuaris i contrasenyes d'una web.
 
 ### 6. Client-servidor
-És un model on el **client**, normalment el navegador, fa una petició al **servidor**, i aquest li respon amb la informació que ha demanat. Per exemple, quan entrem en una pàgina web, el navegador demana la pàgina al servidor i el servidor l'envia.
+Es un model on el client, normalment el navegador, fa una peticio al servidor, i aquest li respon amb la informacio que ha demanat. Per exemple, quan entrem en una pagina web, el navegador demana la pagina al servidor i el servidor l'envia.
 
 ## Tasca 2 · Mapa mental de l'arquitectura CMS
 
@@ -60,26 +60,26 @@ status: completat
 - # Mapa mental: Arquitectura d'un CMS
 
 - **CMS**
-  - **Capa de presentació**
-    - Interfície d'administració
+  - **Capa de presentacio**
+    - Interficie d'administracio
     - Plantilles i temes
-    - Pàgines web
+    - Pagines web
     - Formularis
-  - **Capa de lògica**
-    - Gestió d'usuaris
-    - Gestió de continguts
-    - Gestió de permisos
+  - **Capa de logica**
+    - Gestio d'usuaris
+    - Gestio de continguts
+    - Gestio de permisos
     - Plugins i extensions
   - **Capa de dades**
     - Base de dades
     - Taules
-    - Fitxers multimèdia
-    - Còpies de seguretat
+    - Fitxers multimedia
+    - Copies de seguretat
   - **Capa d'infraestructura**
     - Servidor web
     - Sistema operatiu
     - Servidor de base de dades
-    - Connexió a Internet
+    - Connexio a Internet
 
 ## Tasca 3 · Taula comparativa amb IA
 
@@ -119,7 +119,7 @@ status: completat
 
 > [### Reflexió IA
 
-He revisat la resposta de la IA i he comprovat que la informació fos correcta. També he canviat algunes explicacions perquè fossin més fàcils d'entendre. He afegit exemples reals per veure millor la diferència entre una web estàtica i una dinàmica. Ho he fet perquè la taula quedés més clara i em servís per estudiar.
+He revisat la resposta de la IA i he comprovat que la informacio sigui correcta i si hi havien alguns errors per part de la IA, per aixi corregirlos, pero ha tingut molts pocs errors en general, He afegit uns exemples reals per veure millor la diferencia que hi 
 
 ## Tasca 4 · Diari d'aprenentatge
 
