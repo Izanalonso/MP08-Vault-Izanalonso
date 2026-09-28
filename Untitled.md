@@ -23,12 +23,25 @@ status: completat
 > - Insuficient (0-4): nota absent, buida o copiada íntegrament.
 
 > [!NOTE] Definicions clau
-> - **URL**: [la teva definició]
-> - **HTTP/HTTPS**: [la teva definició]
-> - **Servidor web**: [la teva definició]
-> - **CMS**: [la teva definició]
-> - **Base de dades**: [la teva definició]
-> - **Client-servidor**: [la teva definició]
+>## Conceptes d'Aplicacions Web
+
+### 1. URL
+És l'adreça que serveix per trobar una pàgina o un recurs a Internet. Per exemple, `https://www.google.com` és una URL.
+
+### 2. HTTP/HTTPS
+És el protocol que permet que el navegador i el servidor es comuniquin. **HTTPS** és la versió segura d'HTTP perquè les dades viatgen xifrades.
+
+### 3. Servidor web
+És un ordinador o programa que guarda i envia les pàgines web quan un usuari les demana des del navegador.
+
+### 4. CMS
+És un sistema que permet crear i gestionar una pàgina web sense haver de programar-ho tot manualment. Un exemple és **WordPress**.
+
+### 5. Base de dades
+És un sistema on es guarda informació de manera ordenada perquè es pugui consultar, modificar o eliminar fàcilment. Per exemple, pot guardar els usuaris i contrasenyes d'una web.
+
+### 6. Client-servidor
+És un model on el **client**, normalment el navegador, fa una petició al **servidor**, i aquest li respon amb la informació que ha demanat. Per exemple, quan entrem en una pàgina web, el navegador demana la pàgina al servidor i el servidor l'envia.
 
 ## Tasca 2 · Mapa mental de l'arquitectura CMS
 
