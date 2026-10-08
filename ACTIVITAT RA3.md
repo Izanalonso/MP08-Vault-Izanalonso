@@ -1,7 +1,7 @@
 01-RA1-GestorsContinguts/A3-XAMPP/instal·lacio-xampp.md
 ---
 tags: [MP08, RA1, A3, XAMPP, Apache, MySQL]
-created: [DATA D'AVUI]
+created: [8/10/2026]
 status: completat
 ---
 
@@ -24,13 +24,86 @@ status: completat
 
 ## Resposta de la IA (guia d'instal·lació)
 
-[enganxa aquí la resposta completa de la IA, sense editar-la]
+# Instal·lar XAMPP a Windows per a WordPress
+
+Descarrega **XAMPP per a Windows** des de la web oficial d'Apache Friends.
+
+Durant la instal·lació, selecciona aquests components:
+
+```text
+Apache
+MariaDB
+PHP
+phpMyAdmin
+```
+
+Pots deixar la carpeta d'instal·lació per defecte:
+
+```text
+C:\xampp
+```
+
+Quan acabi la instal·lació, obre **XAMPP Control Panel** i inicia **Apache** i **MySQL/MariaDB**.
+
+Per comprovar que Apache funciona, obre:
+
+```text
+http://localhost
+```
+
+Per comprovar la base de dades, obre:
+
+```text
+http://localhost/phpmyadmin
+```
+
+Ara descarrega WordPress, descomprimeix-lo i copia la carpeta `wordpress` dins:
+
+```text
+C:\xampp\htdocs\
+```
+
+Crea una base de dades anomenada:
+
+```text
+wordpress
+```
+
+A continuació, obre:
+
+```text
+http://localhost/wordpress
+```
+
+Durant la instal·lació de WordPress utilitza:
+
+```text
+Base de dades: wordpress
+Usuari: root
+Contrasenya: [buida]
+Servidor: localhost
+```
+
+Quan finalitzi, el lloc estarà disponible a:
+
+```text
+http://localhost/wordpress
+```
+
+I el panell d'administració a:
+
+```text
+http://localhost/wordpress/wp-admin
+```
+
+Si aquestes adreces funcionen i Apache i MariaDB apareixen com a actius al XAMPP Control Panel, l'entorn local està correctament configurat.
+
 
 ## Procés real (captures ShareX)
 
 ### 1. Descàrrega
 ![[xampp-01-descarrega.png]]
-
+![[Captura de pantalla 2026-10-07 132108.png]]
 ### 2. Selecció de components
 ![[xampp-02-components.png]]
 
