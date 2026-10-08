@@ -102,29 +102,24 @@ Si aquestes adreces funcionen i Apache i MariaDB apareixen com a actius al XAMPP
 ## Procés real (captures ShareX)
 
 ### 1. Descàrrega
-![[xampp-01-descarrega.png]]
 ![[Captura de pantalla 2026-10-07 132108.png]]
 ### 2. Selecció de components
-![[xampp-02-components.png]]
-
+![[Captura de pantalla 2026-10-07 132235.png]]
 ### 3. Control Panel amb Apache i MySQL actius
-![[xampp-03-control-panel.png]]
-
+![[Captura de pantalla 2026-10-07 132343.png]]
 ### 4. localhost funcionant
-![[xampp-04-localhost.png]]
-
+![[Captura de pantalla 2026-10-07 132425.png]]
 ### 5. phpMyAdmin i base de dades creada
-![[xampp-05-phpmyadmin.png]]
-
+![[Captura de pantalla 2026-10-07 132646.png]]
 ## Versió instal·lada
-- **XAMPP**: [versió]
-- **PHP**: [versió]
-- **SO**: [la teva versió de Windows]
+- **XAMPP**: Versió 8.2.12
+- **PHP**: Versió 8.2.12
+- **SO**: Windows 11 Pro, Dev versión OS Build 21996.1
 
 > [!WARNING] Error trobat
-> **Símptoma:** [descriu l'error, o escriu "cap error"]
-> **Causa:** [per què passa, si n'hi ha]
-> **Solució aplicada:** [què has fet exactament]
+> **Símptoma:** Windows mostra el missatge "Go to setting to activate Windows" perquè en la màquina virtual no estava activada.
+> **Causa:** La màquina virtual utilitza una instal·lació de Windows 11 que no està activada
+> **Solució aplicada:** No s'ha activat 
 
 > [!TIP] Comparativa: IA vs. procés real
 > [Ha explicat la IA algun pas de manera diferent al que realment has
