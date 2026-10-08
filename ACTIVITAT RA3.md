@@ -117,9 +117,9 @@ Si aquestes adreces funcionen i Apache i MariaDB apareixen com a actius al XAMPP
 - **SO**: Windows 11 Pro, Dev versión OS Build 21996.1
 
 > [!WARNING] Error trobat
-> **Símptoma:** Windows mostra el missatge "Go to setting to activate Windows" perquè en la màquina virtual no estava activada.
-> **Causa:** La màquina virtual utilitza una instal·lació de Windows 11 que no està activada
-> **Solució aplicada:** No s'ha activat 
+> **Símptoma:** Durant la instal·lació i configuració de XAMPP no s'ha produït cap error
+> **Causa:** No hi ha
+> **Solució aplicada:** No hi ha solució perquè XAMPP s'ha instal·lat i configurat correctament 
 
 > [!TIP] Comparativa: IA vs. procés real
 > [Ha explicat la IA algun pas de manera diferent al que realment has
