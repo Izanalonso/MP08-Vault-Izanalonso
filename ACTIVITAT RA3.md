@@ -122,8 +122,6 @@ Si aquestes adreces funcionen i Apache i MariaDB apareixen com a actius al XAMPP
 > **Solució aplicada:** No hi ha solució perquè XAMPP s'ha instal·lat i configurat correctament 
 
 > [!TIP] Comparativa: IA vs. procés real
-> [Ha explicat la IA algun pas de manera diferent al que realment has
-> fet? S'ha inventat o saltat algun pas? Ha estat útil o l'has hagut
-> de corregir? Escriu-ho aquí amb exemples concrets.]
+>En general, la resposta de la IA ha estat bastant bé, no s'ha inventat cap pas, els pasos han coincidit perfectament amb el procés que jo he fet servir sense IA, les instruccions han estat clares i fàcils de seguir, especialment a l'hora de seleccionar els components necessaris i comprovar que XAMPP funcionava correctament.
 
 
