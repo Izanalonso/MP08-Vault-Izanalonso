@@ -212,35 +212,32 @@ Aquesta separació permet que WordPress combini els fitxers del servidor amb les
 
 ## Estructura real (observada al teu ordinador)
 
-## Estructura real (observada al meu ordinador)
+## Estructura observada al meu ordinador
 
 Dins del directori `C:\xampp\htdocs\wordpress\`, hi ha les carpetes i els fitxers de la instal·lació local de WordPress.
 
-Wordpress/
-wp-admin/
-wp-content/
-wp-includes/
-index.php
-wp-config-php
-wp-login.php
-wp-load.php
-wp-settings.php
-wp-blog-header.php
-wp-cron.php
-xmlrpc.php
-readme.html
-license.txt
-
-```
+**Wordpress/**
+**wp-admin/**
+**wp-content/**
+**wp-includes/**
+**index.php**
+**wp-config-php**
+**wp-login.php**
+**wp-load.php**
+**wp-settings.php**
+**wp-blog-header.php**
+**wp-cron.php**
+**xmlrpc.php**
+**readme.html**
+**license.txt**
 
 Aquesta estructura correspon als directoris i fitxers principals de WordPress. La llista definitiva s'ha de completar a partir dels elements que hi ha realment a l'ordinador.
 
 > [!WARNING] Error trobat durant la instal·lació
-> **Símptoma:** [descriu l'error, o escriu "cap error"]
-> **Causa:** [per què passa, si n'hi ha]
-> **Solució aplicada:** [què has fet exactament]
+> **Símptoma:** No he tingut cap error a l'hora de la instalació
+> **Causa:** No ha passat cap error
+> **Solució aplicada:** Res ja que no hi ha cap error
 
 > [!TIP] Comparativa: IA vs. realitat
-> [La guia de la IA tenia algun pas equivocat, desactualitzat o
-> inventat? Coincidia l'estructura de directoris que et va donar amb
-> la que has trobat realment? Explica-ho amb exemples concrets.]
+>La guia de la IA estava bé i no s'ha equivocat. L'estructura de directoris que em va donar coincidia amb la que he trobat al meu ordinador dins de la carpeta C:\xampp\htdocs\wordpress, Per exemple, he vist les carpetes **wp-admin, wp-content i wp-includes**. També hi ha fitxers importants com **index.php i wp-config.php**, Cada carpeta i fitxer té una funció diferent: wp-admin serveix per administrar **WordPress, wp-content** conté els temes, els plugins i les imatges, i **wp-config.php** conté la configuració per connectar amb la base de dades. Per tant, l'estructura que m'havia explicat la IA coincidia amb la instal·lació de WordPress que he fet amb XAMPP. No he trobat cap error important en aquesta part.
+
