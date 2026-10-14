@@ -138,33 +138,102 @@ define( 'DB_CHARSET', 'utf8mb4' );
 /** The database collate type. Don't change this if in doubt. */
 define( 'DB_COLLATE', 'utf8mb4_unicode_ci' );
 
-define('AUTH_KEY',         '%,3PgmG_]yc[5(@+A%!l?}-q6f&x`io-VnxId@XJOWwN5DyJ|Mm6@8Z8^)~I:-UO');
+define('AUTH_KEY',         XXXXXXXXXXX);
 
-define('SECURE_AUTH_KEY',  '!|%2,q3|exl0-#U L^{Z>Arxn G&w,|e:4JLGKz{dQ-.nc-?||`5gwmSUM|-gj81');
+define('SECURE_AUTH_KEY',  XXXXXXXXXXX);
 
-define('LOGGED_IN_KEY',    '|}>S?A#Zh13WHy:Er|f2&6DP}}sIzG.Fx(#-8ddi>LD9wR<PaAy{XdC)3,E*LJp|');
+define('LOGGED_IN_KEY',    XXXXXXXXXXX);
 
-define('NONCE_KEY',        'ngtd%vqA:e8++9P7T+id?z34cn&B^yj.w-IEV z##;]6-iz MYHl>O#(XRp~b6NP');
+define('NONCE_KEY',        XXXXXXXXXXX);
 
-define('AUTH_SALT',        '{0~`Kg% =JPMW|:-aIrca6TRK0f(V?NkCms=8v.HNTJgnB.4`>9I {[1>_jt[PGG');
+define('AUTH_SALT',        XXXXXXXXXXX);
 
-define('SECURE_AUTH_SALT', 'X-$NI9)/)!OPC)jV23+MQYS[}hN,:TU/7RHU`O1|Q[HKWUU0@:xEHwWTT1uWRgvF');
+define('SECURE_AUTH_SALT', XXXXXXXXXXX);
 
 define('LOGGED_IN_SALT',   XXXXXXXXXXX);
 
 define('NONCE_SALT',      XXXXXXXXXXXX);
 
+define( 'WP_DEBUG', true );
+define( 'WP_DEBUG_LOG', true );
+define( 'WP_DEBUG_DISPLAY', false );
+
 ```
 
 ## Estructura de directoris segons la IA
 
-[enganxa aquí, tal qual, el que t'ha dit la IA sobre com queden
-organitzats els fitxers de WordPress dins de htdocs]
+## Estructura de directoris segons la IA
+
+WordPress és un sistema de gestió de continguts (CMS) que organitza els seus fitxers en diferents directoris, cadascun amb una funció específica. En una instal·lació local amb XAMPP a Windows, l'estructura habitual es troba dins del directori `C:\xampp\htdocs\wordpress\`.
+
+L'estructura principal de directoris i fitxers de WordPress és la següent:
+
+```text
+C:\xampp\htdocs\wordpress\
+│
+├── wp-admin\              # Fitxers del panell d'administració
+│
+├── wp-content\            # Continguts i elements personalitzables
+│   ├── plugins\            # Extensions instal·lades
+│   ├── themes\             # Temes i dissenys del lloc web
+│   └── uploads\            # Imatges i altres fitxers multimèdia
+│
+├── wp-includes\            # Funcions i biblioteques internes del nucli
+│
+├── index.php               # Punt d'entrada principal de WordPress
+├── wp-config.php           # Configuració de WordPress i connexió a la BD
+├── wp-login.php            # Formulari d'inici de sessió
+├── wp-load.php              # Carrega l'entorn i la configuració de WordPress
+├── wp-settings.php          # Inicialitza els components del sistema
+├── .htaccess                # Regles de configuració d'Apache, si existeix
+└── readme.html              # Informació general de WordPress, si existeix
+```
+
+### Funció dels directoris principals
+
+- **`wp-admin`**: conté els fitxers necessaris per gestionar el lloc web des del panell d'administració.
+- **`wp-content`**: emmagatzema els elements que es poden personalitzar, com ara els temes, les extensions i els fitxers multimèdia.
+- **`wp-includes`**: conté funcions, classes i biblioteques que formen part del nucli de WordPress.
+
+### Relació amb la base de dades
+
+El fitxer `wp-config.php` conté els paràmetres de configuració necessaris perquè WordPress es connecti amb el servidor de bases de dades MySQL o MariaDB. En aquesta instal·lació local, els valors configurats són:
+
+- **Nom de la base de dades:** `wordpress_db`
+- **Usuari de la base de dades:** `root`
+- **Servidor de la base de dades:** `localhost`
+- **Contrasenya:** buida, si es manté la configuració predeterminada de XAMPP.
+
+La base de dades emmagatzema principalment les entrades, les pàgines, els usuaris i diverses opcions de configuració del lloc web. En canvi, els temes, les extensions i els fitxers multimèdia es guarden principalment al sistema de fitxers.
+
+Aquesta separació permet que WordPress combini els fitxers del servidor amb les dades de la base de dades per generar les pàgines web dinàmicament.
+
+**Nota:** aquesta és l'estructura habitual d'una instal·lació de WordPress. La presència d'alguns fitxers, com ara `.htaccess` i `readme.html`, pot variar segons la configuració i la versió instal·lada.
 
 ## Estructura real (observada al teu ordinador)
 
-[obre C:\xampp\htdocs\wordpress i escriu aquí què hi trobes
-realment -- carpetes i fitxers principals]
+## Estructura real (observada al meu ordinador)
+
+Dins del directori `C:\xampp\htdocs\wordpress\`, hi ha les carpetes i els fitxers de la instal·lació local de WordPress.
+
+Wordpress/
+wp-admin/
+wp-content/
+wp-includes/
+index.php
+wp-config-php
+wp-login.php
+wp-load.php
+wp-settings.php
+wp-blog-header.php
+wp-cron.php
+xmlrpc.php
+readme.html
+license.txt
+
+```
+
+Aquesta estructura correspon als directoris i fitxers principals de WordPress. La llista definitiva s'ha de completar a partir dels elements que hi ha realment a l'ordinador.
 
 > [!WARNING] Error trobat durant la instal·lació
 > **Símptoma:** [descriu l'error, o escriu "cap error"]
