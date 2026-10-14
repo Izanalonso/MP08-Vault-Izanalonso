@@ -121,8 +121,39 @@ Introdueix les credencials creades durant la instal·lació.
 ## wp-config.php (versió anonimitzada)
 
 ```php
-[enganxa aquí el teu wp-config.php -- si DB_PASSWORD o les claus
-AUTH/SALT no són buides, substitueix els valors reals per XXXX]
+define( 'DB_NAME', 'wordpress_db' );
+
+/** Database username */
+define( 'DB_USER', 'root' );
+
+/** Database password */
+define( 'DB_PASSWORD', '' );
+
+/** Database hostname */
+define( 'DB_HOST', 'localhost' );
+
+/** Database charset to use in creating database tables. */
+define( 'DB_CHARSET', 'utf8mb4' );
+
+/** The database collate type. Don't change this if in doubt. */
+define( 'DB_COLLATE', 'utf8mb4_unicode_ci' );
+
+define('AUTH_KEY',         '%,3PgmG_]yc[5(@+A%!l?}-q6f&x`io-VnxId@XJOWwN5DyJ|Mm6@8Z8^)~I:-UO');
+
+define('SECURE_AUTH_KEY',  '!|%2,q3|exl0-#U L^{Z>Arxn G&w,|e:4JLGKz{dQ-.nc-?||`5gwmSUM|-gj81');
+
+define('LOGGED_IN_KEY',    '|}>S?A#Zh13WHy:Er|f2&6DP}}sIzG.Fx(#-8ddi>LD9wR<PaAy{XdC)3,E*LJp|');
+
+define('NONCE_KEY',        'ngtd%vqA:e8++9P7T+id?z34cn&B^yj.w-IEV z##;]6-iz MYHl>O#(XRp~b6NP');
+
+define('AUTH_SALT',        '{0~`Kg% =JPMW|:-aIrca6TRK0f(V?NkCms=8v.HNTJgnB.4`>9I {[1>_jt[PGG');
+
+define('SECURE_AUTH_SALT', 'X-$NI9)/)!OPC)jV23+MQYS[}hN,:TU/7RHU`O1|Q[HKWUU0@:xEHwWTT1uWRgvF');
+
+define('LOGGED_IN_SALT',   XXXXXXXXXXX);
+
+define('NONCE_SALT',      XXXXXXXXXXXX);
+
 ```
 
 ## Estructura de directoris segons la IA
