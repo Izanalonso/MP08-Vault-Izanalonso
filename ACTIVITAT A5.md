@@ -1,6 +1,14 @@
 ---
-tags: [MP08, RA1, A5, WordPress, temes, widgets, child-theme]
-created: [DATA D'AVUI]
+tags:
+  - MP08
+  - RA1
+  - A5
+  - WordPress
+  - temes
+  - widgets
+  - child-theme
+created:
+  - 5/11/2026
 status: completat
 ---
 01-RA1-GestorsContinguts/A5-Temes/personalitzacio-visual.md
@@ -29,18 +37,17 @@ status: completat
 
 ## Widgets configurats
 
-![[Scree]]
-![[widgets-lloc-real.png]]
+
+![[Screenshot 2026-11-05 090946.png]]
 
 ## Child Theme
 
-![[child-theme-actiu.png]]
+![[Screenshot 2026-11-05 091605.png]]
 
 > [!QUOTE] Prompt utilitzat (si has tingut algun problema)
-> [enganxa aquí el prompt que vas construir a la secció 4]
+> **Primer prompt:** Actua como experto en personalización de temas y astra en WordPress, estoy haciendo una actividad de WordPress themes, tengo que poner 4 widgets y no estan saliendo como yo esperaba, hay widgets que o no funcionan, o sale mal y nose que hacer, tengo que poner widgets de búsqueda, de categorias, de entradas recientes y un bloque de texto personalizado con mi nobre y grupo, el nombre es iStudio, necessito los pasos a seguir para que funcione bien.
+> **Segundo prompt**: Bien, ahora necesito crear un Astra-child en la carpeta **"C:\xampp\htdocs\wordpress\wp-content\themes\astra-child\"** y poner dos archivos: style.css y functions.php, el problema es que no se activa, necesito que me digas el paso a paso para solucionarlo.
+
 
 > [!TIP] Com t'ha ajudat la IA
-> [explica quin problema tenies, què et va respondre la IA, i si la
-> solució va funcionar tal qual o vas haver d'ajustar-la. Si no has
-> tingut cap problema, escriu-ho igualment: "No he necessitat la IA,
-> tot ha funcionat seguint els passos oficials."]
+> He tenido problemas con los widgets y con la creación y activación de Astra Child en WordPress. La IA me ha ayudado explicándome cómo configurar los widgets de búsqueda, categorías, entradas recientes y texto personalizado con mi nombre y grupo iStudio. También me ha enseñado a crear los archivos style.css y functions.php, activar el tema hijo y solucionar los errores que me aparecían. Gracias a su ayuda he podido entender mejor cómo funciona WordPress y seguir los pasos correctamente."
