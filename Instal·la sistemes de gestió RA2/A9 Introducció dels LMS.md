@@ -2,7 +2,7 @@
 02-RA2-LMS-Moodle/A9-Introduccio/conceptes-lms.md
 ---
 tags: [MP08, RA2, A9, LMS, Moodle, conceptes]
-created: [DATA D'AVUI]
+created: [10/11/26]
 status: completat
 ---
 
@@ -24,17 +24,27 @@ status: completat
 >   taula, o sense diagrama.
 
 > [!NOTE] Definicions clau
-> - **LMS**: [la teva definició]
-> - **SCORM**: [la teva definició]
-> - **xAPI (Tin Can)**: [la teva definició]
-> - **Rols bàsics (estudiant/professor/administrador)**: [la teva definició]
+> - **LMS**: És una plataforma que permet a un professor organitzar un curs i al alumnes aprendre, entregar tasques i consultar notes.
+> - **SCORM**: És un estàndard que es poden utilitzar en diferents plataformes LMS compatibles
+> - **xAPI (Tin Can)**: És un altre estàndard que permet registrar experiencies i activitats d'aprenentatge d'una persona, fins i tot fora d'un LMS
+> - **Rols bàsics (estudiant/professor/administrador)**: Són els permisos que té cada usuari dins de la plataforma, l'estudiant consulta materials i fa activitats, el professor crea cursos i corregeix tasques, o l'administrador gestions els usuaris i confugira la plataforma.
 
 > [!QUOTE] El prompt que he construït
-> [enganxa aquí el prompt que vas escriure a la secció 4]
+> Actua com expert especialitzat en tecnologia educativa, soc alumne de 1 SMX, i vull entendre quin LMS s'adapta a quin context, necessito que en facis una taula amb columnes "Moodle/Canvas/Google classroom i les files que calguin, la resposta te que ser en format Markdown.
 
 ## Taula generada per la IA (sense editar)
 
-[enganxa aquí la taula tal com te l'ha donat la IA]
+## Taula comparativa LMS
+
+| Característica | Moodle | Canvas | Google Classroom |
+|---|---|---|---|
+| **Model de llicència** | Programari lliure (GPL v3) | Codi obert (AGPLv3) i versió comercial | Programari propietari |
+| **Cost** | Gratuït si s'instal·la en servidor propi; hosting i manteniment poden tenir cost | Versió institucional de pagament; cost segons contracte | Gratuït en l'edició Education Fundamentals per a institucions elegibles |
+| **Hosting** | Autoallotjat o al núvol (MoodleCloud) | Principalment al núvol; també es pot autoallotjar la versió de codi obert | Només al núvol de Google |
+| **Estàndards suportats (SCORM/xAPI)** | SCORM integrat; xAPI mitjançant plugins o integracions | SCORM mitjançant integració; xAPI parcial amb eines externes | No té suport natiu complet per SCORM ni xAPI |
+| **Facilitat d'ús** | Mitjana: moltes opcions i pot requerir aprenentatge inicial | Alta: interfície moderna i organització clara | Molt alta: senzill i intuïtiu |
+| **Personalització** | Molt alta: plugins, temes i modificació del codi | Alta: integracions i modificació del codi obert | Baixa: opcions limitades de personalització |
+| **Millor cas d'ús** | Centres educatius i FP que necessiten cursos i avaluacions completes | Universitats i institucions que busquen una plataforma robusta | Escoles i professors que volen gestionar tasques i materials fàcilment |
 
 > [!WARNING] Dades corregides després de verificar-les
 > - **Dada 1**: [què deia la IA] -> [què diu la font oficial] -- Font: [URL]
