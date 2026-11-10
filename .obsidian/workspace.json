@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ACTIVITAT A5.md",
+                "file": "Instal·la sistemes de gestió RA2/A9 Introducció dels LMS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ACTIVITAT A5"
+              "title": "A9 Introducció dels LMS"
             }
           }
         ],
@@ -202,7 +202,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "ACTIVITAT A5.md",
+                "file": "Instal·la sistemes de gestió RA2/A9 Introducció dels LMS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -242,31 +242,38 @@
   },
   "active": "46b060710ae9beeb",
   "lastOpenFiles": [
-    "Screenshot 2026-11-05 091605.png",
-    "Screenshot 2026-11-05 090946.png",
-    "Screenshot 2026-11-05 090946.md",
-    "ACTIVITAT A5.md",
-    "ACTIVITAT RA3.md",
+    "Instal·la gestors de continguts RA1/Instal·ació Wordpress sobre XAMPP/ACTIVITAR RA4.md",
+    "Instal·la sistemes de gestió RA2/A9 Introducció dels LMS.md",
+    "Instal·la sistemes de gestió RA2",
+    "Captures",
     "Captura de.md",
-    "Screenshot 2026-11-05 090749.png",
-    "Pasted image 20261105090649.png",
-    "Pasted image 20261105090545.png",
-    "ACTIVITAR RA4.md",
-    "Captura de pantalla 2026-10-07 132108.png",
-    "A2 Activitats.md",
+    "Instal·la gestors de continguts RA1/Personalització de WordPress",
+    "Instal·la gestors de continguts RA1/Instalació XAMPP/ACTIVITAT RA3.md",
+    "Instal·la gestors de continguts RA1/Instal·ació Wordpress sobre XAMPP",
+    "Instal·la gestors de continguts RA1/A2 Conceptes Bàsics/A2 Activitats.md",
+    "Instal·la gestors de continguts RA1/Instalació XAMPP",
+    "Instal·la gestors de continguts RA1/A2 Conceptes Bàsics",
+    "Untitled/Untitled.md",
+    "Untitled 1",
+    "Instal·la gestors de continguts RA1",
+    "Instal·la gestors de continguts RA1/Personalització de WordPress/ACTIVITAT A5.md",
+    "Captures/Screenshot 2026-11-05 091605.png",
+    "Captures/Screenshot 2026-11-05 090946.png",
+    "Captures/Screenshot 2026-11-05 090946.md",
+    "Captures/Screenshot 2026-11-05 090749.png",
+    "Captures/Pasted image 20261105090649.png",
+    "Captures/Pasted image 20261105090545.png",
+    "Captures/Captura de pantalla 2026-10-07 132108.png",
     "Dirari Aprenentatge.md",
-    "Captura de pantalla 2026-10-07 132235.png",
-    "Captura de pantalla 2026-10-07 132343.png",
-    "Captura de pantalla 2026-10-07 132425.png",
-    "Captura de pantalla 2026-10-07 132646.png",
-    "Pasted image 20261007121413.png",
+    "Captures/Captura de pantalla 2026-10-07 132235.png",
+    "Captures/Captura de pantalla 2026-10-07 132343.png",
+    "Captures/Captura de pantalla 2026-10-07 132425.png",
+    "Captures/Captura de pantalla 2026-10-07 132646.png",
     "Prompt IA RA3.md",
     "Captures.md",
     "01-RA1-GestorsContinguts/A3-XAMPP/instal·lacio-xampp.md",
     "01-RA1-GestorsContinguts/A3-XAMPP",
     "01-RA1-GestorsContinguts",
-    "Untitled 1",
-    "README.md",
-    "Untitled"
+    "README.md"
   ]
 }
