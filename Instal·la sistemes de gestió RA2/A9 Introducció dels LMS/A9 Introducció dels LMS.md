@@ -61,18 +61,19 @@ status: completat
 | **Millor cas d'ús** | Centres educatius, FP i universitats que necessiten cursos, activitats i avaluacions completes i personalitzables. | Universitats i institucions que busquen una plataforma completa, integrada i amb gestió avançada. | Escoles i professors que volen compartir materials, gestionar tasques i comunicar-se fàcilment amb els alumnes. |
 
 ## Exemples reals a Catalunya
+
 - Universitat Autònoma de Barcelona (UAB) -- https://sso.uab.cat/cas/login?service=https%3A%2F%2Fcv.uab.cat%2Fprotected%2Findex.jsp
 - Universitat Rovira i Virgili -- [https://campusvirtual.urv.cat/local/alternatelogin/index.php]()
-- [Institució 3] -- [https://campusvirtual.ub.edu/]()
+- Universitat de Barcelona (UB) -- [https://campusvirtual.ub.edu/]()
 
 ## Jerarquia d'un LMS (Moodle)
 
 ```
 Lloc Moodle (Site)
-└── Categories -- [explica què és amb un exemple]
-    └── Cursos -- [explica què és amb un exemple]
-        └── Seccions / Temes -- [explica què és amb un exemple]
-            └── Activitats i Recursos -- [explica què és amb un exemple]
+└── Categories -- Agrupen cursos relacionats. Exemple: Aplicacions Web
+    └── Cursos -- Contenen els continguts d'una assignatura. Exemple: RA2 - LMS
+        └── Seccions / Temes -- Organitzen els continguts del curs. Exemple:    Tema 1 - Introducció als LMS
+            └── Activitats i Recursos -- Materials i excercicis per aprendre. Exemple: apunts PDF, qüestionaris i tasques.
 ```
 
 ## Enllaços

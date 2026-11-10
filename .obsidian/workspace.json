@@ -41,7 +41,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Instal·la sistemes de gestió RA2/A9 Introducció dels LMS.md",
+                "file": "Instal·la sistemes de gestió RA2/A9 Introducció dels LMS/A9 Introducció dels LMS.md",
                 "mode": "source",
                 "source": false
               },
@@ -202,7 +202,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Instal·la sistemes de gestió RA2/A9 Introducció dels LMS.md",
+                "file": "Instal·la sistemes de gestió RA2/A9 Introducció dels LMS/A9 Introducció dels LMS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -240,10 +240,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "46b060710ae9beeb",
+  "active": "2b5fd2b03719dbae",
   "lastOpenFiles": [
+    "Instal·la sistemes de gestió RA2/A9 Introducció dels LMS",
     "enllaç.md",
-    "Instal·la sistemes de gestió RA2/A9 Introducció dels LMS.md",
+    "Instal·la sistemes de gestió RA2/A9 Introducció dels LMS/A9 Introducció dels LMS.md",
     "Instal·la gestors de continguts RA1/Instal·ació Wordpress sobre XAMPP/ACTIVITAR RA4.md",
     "Instal·la sistemes de gestió RA2",
     "Captures",
