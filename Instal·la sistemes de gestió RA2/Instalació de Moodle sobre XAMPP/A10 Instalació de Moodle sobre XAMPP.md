@@ -561,9 +561,11 @@ require_once(__DIR__ . '/lib/setup.php');
 
 ```
 
-![[Pasted image 20261123104039.png]]
+![[Imatge Server Checks.png]]
 
 > [!WARNING] Error trobat durant la instal·lació
-> **Símptoma:** [He tingut problemes ]
-> **Causa:** [per què passa, si n'hi ha]
-> **Solució aplicada:** [què has fet exactament]
+> **Símptoma:** he tingut problemes amb l'extensió cURL i l'extensió intl
+> 
+> **Causa:** php_curl.dll no podia carregar-se perqué no trobava les seves DLL dependents, C:\xampp\php no era al path de windows, la extensió intl, fallava pel mateix motiu
+> 
+> **Solució aplicada:** Afegir C:\xampp\php al path del sistema, tancar XAMPP, reiniciar el PC i tornar a iniciar apache com a administrador.
