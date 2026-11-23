@@ -31,80 +31,86 @@ status: completat
 > També necessito ajuda per instal·lar Moodle i comprovar que funciona correctament i que no hi ha avisos importants.
 > 
 > Explica'm els passos de manera fàcil d'entendre, amb les comandes i els codis que necessiti. Si apareix algun error, ajuda'm a trobar què passa i com solucionar-lo.
-
-
-
-
-
 ## Resposta de la IA
 
-# Instal·lació de Moodle amb XAMPP 8.2 a Windows
+# Instalación de Moodle en Windows con XAMPP 8.2
 
-## 1. Objectiu de la pràctica
+## 1. Introducción
 
-Instal·lar i configurar Moodle en un ordinador amb Windows utilitzant XAMPP 8.2.
+El objetivo de esta práctica es instalar y configurar Moodle en un ordenador con Windows utilizando XAMPP 8.2 como servidor local.
 
-Durant la pràctica configurarem PHP, crearem una base de dades, prepararem el directori de dades, instal·larem Moodle i comprovarem que funciona correctament.
+Moodle es una plataforma de aprendizaje virtual (LMS) que permite crear cursos, gestionar usuarios y compartir recursos educativos.
 
-### Estructura final
+Para realizar la instalación utilizaremos:
+
+- Windows 10 o Windows 11.
+- XAMPP 8.2.
+- Apache como servidor web.
+- PHP 8.2.
+- MariaDB/MySQL como sistema gestor de bases de datos.
+- Moodle como plataforma educativa.
+
+Al finalizar, tendremos Moodle funcionando en nuestro ordenador mediante `localhost` o un dominio local.
+
+## 2. Preparar XAMPP
+
+### 2.1. Iniciar los servicios
+
+1. Abrir XAMPP Control Panel.
+2. Iniciar Apache.
+3. Iniciar MySQL.
+4. Comprobar que ambos servicios aparecen como `Running`.
+
+Para comprobar que Apache funciona, abrir el navegador y acceder a:
 
 ```text
-C:\
-├── xampp\
-│   ├── apache\
-│   ├── mysql\
-│   ├── php\
-│   └── htdocs\
-│       └── moodle\
-│           └── public\
-│
-└── moodledata\
+http://localhost
 ```
 
-- `htdocs/moodle`: conté els fitxers de Moodle.
-- `moodledata`: conté els fitxers pujats pels usuaris i altres dades internes.
-- `moodle_db`: base de dades on Moodle desa la informació.
+Debería aparecer la página principal de XAMPP.
 
-**Important:** la carpeta `moodledata` ha d'estar fora de `htdocs` per evitar que els seus continguts siguin accessibles directament des del navegador.
+### 2.2. Comprobar las versiones
 
----
+Acceder a phpMyAdmin:
 
-## 2. Configuració del fitxer php.ini
+```text
+http://localhost/phpmyadmin
+```
 
-El fitxer `php.ini` conté la configuració de PHP i permet activar les extensions necessàries per executar Moodle.
+Ejecutar la siguiente consulta SQL:
 
-### 2.1. Obrir php.ini
+```sql
+SELECT VERSION();
+```
 
-1. Obrir XAMPP Control Panel.
-2. Buscar el mòdul Apache.
-3. Prémer el botó `Config`.
-4. Seleccionar `PHP (php.ini)`.
+Esto permite conocer la versión de MariaDB/MySQL instalada.
 
-Ruta del fitxer:
+También es importante comprobar la versión de PHP, que debe ser compatible con la versión de Moodle que instalaremos.
+
+## 3. Configurar el archivo php.ini
+
+### 3.1. Localizar php.ini
+
+La ubicación habitual del archivo es:
 
 ```text
 C:\xampp\php\php.ini
 ```
 
-Abans de modificar-lo, és recomanable fer una còpia de seguretat.
+Para abrirlo:
 
-### 2.2. Activar les extensions PHP
+1. Abrir XAMPP Control Panel.
+2. Buscar Apache.
+3. Pulsar el botón Config.
+4. Seleccionar PHP (php.ini).
 
-Per activar una extensió cal eliminar el punt i coma (`;`) que apareix davant de la línia.
+También podemos abrirlo con Visual Studio Code o el Bloc de notas.
 
-Exemple:
+### 3.2. Activar las extensiones PHP
 
-```ini
-;extension=curl
-```
+Buscar las siguientes extensiones en el archivo.
 
-Canviar per:
-
-```ini
-extension=curl
-```
-
-Extensions que cal comprovar:
+Si aparecen comentadas con un punto y coma (`;`), eliminarlo.
 
 ```ini
 extension=curl
@@ -114,71 +120,86 @@ extension=mbstring
 extension=mysqli
 extension=openssl
 extension=soap
-extension=sodium
-extension=zip
-extension=fileinfo
-extension=exif
-extension=dom
-extension=simplexml
 extension=xml
-extension=xmlreader
-extension=xmlwriter
+extension=zip
+extension=sodium
+extension=exif
+extension=fileinfo
 ```
 
-No cal duplicar les extensions que ja estiguin activades.
+Las extensiones principales son:
 
-### 2.3. Configurar els paràmetres de PHP
+| Extensión | Función |
+|---|---|
+| curl | Conexiones HTTP y HTTPS |
+| gd | Procesamiento de imágenes |
+| intl | Internacionalización |
+| mbstring | Gestión de caracteres |
+| mysqli | Conexión con MySQL/MariaDB |
+| openssl | Conexiones seguras |
+| soap | Servicios web |
+| xml | Procesamiento XML |
+| zip | Gestión de archivos comprimidos |
+| sodium | Funciones criptográficas |
+| exif | Metadatos de imágenes |
+| fileinfo | Identificación de archivos |
 
-Buscar aquests paràmetres i configurar-los:
+No hay que añadir extensiones duplicadas ni activar extensiones que no estén disponibles en la instalación de PHP.
+
+### 3.3. Configurar los parámetros de PHP
+
+Buscar los siguientes parámetros y configurar sus valores:
 
 ```ini
-max_execution_time = 300
-max_input_time = 300
-max_input_vars = 5000
+memory_limit=512M
 
-memory_limit = 512M
+max_execution_time=300
 
-post_max_size = 128M
-upload_max_filesize = 128M
+max_input_time=600
 
-max_file_uploads = 20
+max_input_vars=5000
 
-default_charset = "UTF-8"
+post_max_size=128M
 
-file_uploads = On
-session.auto_start = Off
+upload_max_filesize=128M
+
+file_uploads=On
+
+session.auto_start=Off
 ```
 
-**Funció dels paràmetres:**
+Descripción:
 
-| Paràmetre | Funció |
-|---|---|
-| max_execution_time | Temps màxim d'execució d'un script |
-| max_input_time | Temps màxim per processar dades d'entrada |
-| max_input_vars | Nombre màxim de variables d'entrada |
-| memory_limit | Memòria màxima disponible per PHP |
-| post_max_size | Mida màxima d'una petició POST |
-| upload_max_filesize | Mida màxima d'un fitxer pujat |
-| max_file_uploads | Nombre màxim de fitxers pujats simultàniament |
+| Parámetro | Valor | Función |
+|---|---|---|
+| memory_limit | 512M | Memoria máxima para PHP |
+| max_execution_time | 300 | Tiempo máximo de ejecución |
+| max_input_time | 600 | Tiempo máximo de procesamiento de datos |
+| max_input_vars | 5000 | Variables de entrada permitidas |
+| post_max_size | 128M | Tamaño máximo de datos POST |
+| upload_max_filesize | 128M | Tamaño máximo de archivos subidos |
+| file_uploads | On | Permite subir archivos |
 
-### 2.4. Reiniciar Apache
+Estos valores son orientativos para un entorno local de prácticas. Hay que respetar los requisitos de la versión concreta de Moodle.
 
-Després de guardar els canvis:
+### 3.4. Guardar los cambios
 
-1. Obrir XAMPP.
-2. Prémer `Stop` a Apache.
-3. Esperar uns segons.
-4. Prémer `Start`.
+1. Guardar el archivo `php.ini`.
+2. Volver al XAMPP Control Panel.
+3. Detener Apache.
+4. Iniciar Apache nuevamente.
 
-### 2.5. Comprovar la configuració PHP
+Es necesario reiniciar Apache para que PHP cargue la nueva configuración.
 
-Crear un fitxer anomenat `info.php` a:
+### 3.5. Comprobar PHP
+
+Crear un archivo llamado `info.php` dentro de:
 
 ```text
-C:\xampp\htdocs\info.php
+C:\xampp\htdocs
 ```
 
-Contingut:
+Introducir el siguiente código:
 
 ```php
 <?php
@@ -186,58 +207,59 @@ phpinfo();
 ?>
 ```
 
-Obrir el navegador:
+Abrir el navegador y acceder a:
 
 ```text
 http://localhost/info.php
 ```
 
-Comprovar:
+Comprobar:
 
-- PHP Version: 8.2.x.
-- Loaded Configuration File: `C:\xampp\php\php.ini`.
-- Extensions activades: curl, gd, intl, mbstring, mysqli, openssl, sodium i zip.
+- La versión de PHP.
+- El archivo de configuración cargado.
+- Las extensiones activadas.
+- Los valores de configuración modificados.
 
-Després de comprovar-ho, eliminar el fitxer `info.php` per motius de seguretat.
-
----
-
-## 3. Crear la base de dades moodle_db
-
-Moodle necessita una base de dades per guardar usuaris, cursos, configuracions i altra informació.
-
-### 3.1. Iniciar MySQL
-
-Obrir XAMPP Control Panel i prémer `Start` al mòdul MySQL.
-
-Comprovar que Apache i MySQL apareixen en funcionament.
-
-### 3.2. Obrir phpMyAdmin
-
-Accedir a:
+El archivo de configuración cargado debería ser:
 
 ```text
-http://localhost/phpmyadmin/
+C:\xampp\php\php.ini
 ```
 
-### 3.3. Crear la base de dades
+Una vez terminada la comprobación, eliminar `info.php` por seguridad.
 
-1. Seleccionar `Nueva` o `New`.
-2. Escriure el nom:
+## 4. Crear la base de datos moodle_db
+
+Moodle necesita una base de datos para almacenar usuarios, cursos, actividades, calificaciones y configuraciones.
+
+### 4.1. Acceder a phpMyAdmin
+
+Abrir:
+
+```text
+http://localhost/phpmyadmin
+```
+
+### 4.2. Crear la base de datos
+
+1. Seleccionar la pestaña Bases de datos.
+2. Introducir el nombre:
 
 ```text
 moodle_db
 ```
 
-3. Seleccionar la intercalació:
+3. Seleccionar la intercalación:
 
 ```text
 utf8mb4_unicode_ci
 ```
 
-4. Prémer `Crear`.
+4. Pulsar Crear.
 
-També es pot crear mitjançant SQL:
+### 4.3. Crear la base de datos mediante SQL
+
+También podemos utilizar la pestaña SQL:
 
 ```sql
 CREATE DATABASE moodle_db
@@ -245,152 +267,184 @@ DEFAULT CHARACTER SET utf8mb4
 COLLATE utf8mb4_unicode_ci;
 ```
 
-Per comprovar que existeix:
+Comprobar que se ha creado:
 
 ```sql
 SHOW DATABASES;
 ```
 
-La base de dades `moodle_db` ha d'aparèixer a la llista.
+Debe aparecer `moodle_db` en el listado.
 
-### 3.4. Usuari de la base de dades
+### 4.4. Usuario de la base de datos
 
-Per a una pràctica local es pot utilitzar l'usuari `root` de XAMPP.
+En una instalación local de XAMPP es habitual encontrar esta configuración:
 
-En una instal·lació més segura és recomanable crear un usuari específic per a Moodle amb permisos limitats a la base de dades `moodle_db`.
+```text
+Usuario: root
+Contraseña: vacía
+Servidor: localhost
+Puerto: 3306
+```
 
----
+Para una instalación real o un servidor público, es recomendable crear un usuario específico para Moodle, con permisos únicamente sobre su base de datos, y utilizar una contraseña segura.
 
-## 4. Crear la carpeta moodledata
+## 5. Crear la carpeta moodledata
 
-Moodle necessita un directori per guardar documents, imatges, fitxers pujats pels usuaris i altres dades.
+Moodle necesita una carpeta para almacenar los archivos que suben los usuarios.
 
-### 4.1. Crear la carpeta
+Esta carpeta se denomina `moodledata`.
 
-Obrir l'Explorador de Windows i entrar a:
+### 5.1. Crear la carpeta
+
+Abrir el Explorador de archivos de Windows.
+
+Acceder a:
 
 ```text
 C:\
 ```
 
-Crear una carpeta anomenada:
+Crear una carpeta llamada:
 
 ```text
 moodledata
 ```
 
-També es pot fer des de CMD:
-
-```cmd
-mkdir C:\moodledata
-```
-
-### 4.2. Comprovar la ubicació
-
-La carpeta ha de quedar així:
+La ruta completa será:
 
 ```text
 C:\moodledata
 ```
 
-No ha d'estar dins de:
+### 5.2. Estructura de directorios
+
+La estructura del entorno quedará así:
 
 ```text
-C:\xampp\htdocs
+C:\
+│
+├── xampp\
+│   │
+│   ├── apache\
+│   ├── mysql\
+│   ├── php\
+│   │
+│   └── htdocs\
+│       └── moodle\
+│
+└── moodledata\
 ```
 
-### 4.3. Configurar els permisos
+Es muy importante que `moodledata` esté fuera de `htdocs`.
 
-1. Clicar amb el botó dret sobre `C:\moodledata`.
-2. Seleccionar `Propietats`.
-3. Obrir la pestanya `Seguretat`.
-4. Comprovar els permisos de l'usuari que executa Apache.
-5. Assegurar-se que té permisos de lectura i escriptura.
+### 5.3. Configurar los permisos
 
-No és necessari donar permisos totals a tothom.
+Apache necesita permisos de lectura y escritura sobre `C:\moodledata`.
 
----
+Para comprobarlos:
 
-## 5. Comprovar la versió de MariaDB/MySQL
+1. Hacer clic derecho sobre la carpeta.
+2. Seleccionar Propiedades.
+3. Abrir la pestaña Seguridad.
+4. Comprobar los permisos del usuario con el que se ejecuta Apache.
+5. Conceder los permisos necesarios de modificación y escritura.
 
-Abans d'instal·lar Moodle cal comprovar que la versió de la base de dades sigui compatible.
+No es recomendable conceder permisos totales a todos los usuarios de Windows.
 
-Per Moodle 5.1, els requisits són:
+## 6. Comprobar la compatibilidad de Moodle
 
-- PHP 8.2 o superior.
-- MariaDB 10.11.0 o superior.
-- O MySQL 8.4 o superior.
-- Extensió PHP sodium.
-- `max_input_vars` igual o superior a 5000.
+Antes de descargar Moodle debemos comprobar que las versiones de PHP y MariaDB son compatibles.
 
-Per comprovar la versió, entrar a phpMyAdmin i executar:
+No todas las versiones de Moodle funcionan con todas las versiones de XAMPP.
 
-```sql
-SELECT VERSION();
-```
+Consultar los requisitos oficiales:
 
-També es pot consultar des de CMD:
+- https://moodledev.io/general/releases
+- https://moodledev.io/general/releases/5.1
+- https://www.apachefriends.org/download.html
 
-```cmd
-C:\xampp\mysql\bin\mysql.exe -u root -e "SELECT VERSION();"
-```
+Comprobar especialmente:
 
-Si la versió de MariaDB és inferior a 10.11, Moodle 5.1 no compleix els requisits oficials.
+- Versión de PHP.
+- Versión de MariaDB/MySQL.
+- Extensiones PHP obligatorias.
+- Configuración de PHP.
 
-En aquest cas cal actualitzar el motor de base de dades o utilitzar una versió de Moodle compatible amb la versió instal·lada.
+Por ejemplo, Moodle 5.1 necesita PHP 8.2 como mínimo y MariaDB 10.11 como mínimo.
 
-No és recomanable modificar els fitxers interns de Moodle per saltar-se les comprovacions de compatibilitat.
+Si nuestra instalación de XAMPP incorpora una versión de MariaDB anterior, será necesario utilizar un servidor de base de datos compatible.
 
----
+No debemos intentar saltarnos los requisitos de compatibilidad.
 
-## 6. Descarregar i instal·lar Moodle
+## 7. Descargar e instalar Moodle
 
-### 6.1. Descarregar Moodle
+### 7.1. Descargar Moodle
 
-Accedir a la pàgina oficial:
+Acceder a la página oficial:
 
-https://download.moodle.org/releases/supported/
+https://download.moodle.org/
 
-Seleccionar una versió estable compatible amb PHP 8.2 i amb la base de dades instal·lada.
+Descargar la versión compatible con nuestro entorno.
 
-Per exemple, es pot utilitzar Moodle 5.1 si es compleixen tots els requisits.
+### 7.2. Extraer los archivos
 
-Descarregar el paquet ZIP.
-
-### 6.2. Descomprimir Moodle
-
-1. Obrir la carpeta de descàrregues.
-2. Localitzar el fitxer ZIP.
-3. Extreure'n el contingut.
-4. Copiar la carpeta Moodle a:
+1. Abrir la carpeta de descargas.
+2. Localizar el archivo ZIP de Moodle.
+3. Extraer su contenido.
+4. Localizar la carpeta `moodle`.
+5. Copiarla dentro de:
 
 ```text
 C:\xampp\htdocs\
 ```
 
-La ruta final serà:
+La ruta resultante será:
 
 ```text
 C:\xampp\htdocs\moodle
 ```
 
-### 6.3. Configurar Apache per Moodle 5.1
+### 7.3. Comprobar la estructura
 
-Moodle 5.1 utilitza una estructura amb un directori públic anomenat `public`.
+La carpeta debe contener directorios y archivos como:
 
-Per tant, el servidor web ha d'apuntar a:
+```text
+moodle\
+│
+├── admin\
+├── auth\
+├── blocks\
+├── course\
+├── lib\
+├── mod\
+├── theme\
+├── version.php
+└── ...
+```
+
+**Importante:** Moodle 5.1 y versiones posteriores utilizan un directorio `public` como raíz pública del sitio web.
+
+En esas versiones, Apache debe servir:
 
 ```text
 C:\xampp\htdocs\moodle\public
 ```
 
-Obrir el fitxer:
+El directorio de datos debe continuar fuera de `htdocs`.
+
+## 8. Configurar Apache para Moodle
+
+Para utilizar un dominio local, podemos crear un VirtualHost.
+
+### 8.1. Modificar httpd-vhosts.conf
+
+Abrir:
 
 ```text
 C:\xampp\apache\conf\extra\httpd-vhosts.conf
 ```
 
-Afegir aquesta configuració:
+Añadir:
 
 ```apache
 <VirtualHost *:80>
@@ -405,507 +459,111 @@ Afegir aquesta configuració:
 </VirtualHost>
 ```
 
-Guardar el fitxer.
+Esta configuración corresponde a Moodle 5.1 o posterior.
 
-### 6.4. Configurar el fitxer hosts de Windows
+Si utilizamos una versión anterior sin directorio `public`, debemos adaptar el DocumentRoot a la estructura de esa versión.
 
-Obrir el Bloc de notes com a administrador.
+### 8.2. Modificar el archivo hosts
 
-Obrir:
+Abrir como administrador:
 
 ```text
 C:\Windows\System32\drivers\etc\hosts
 ```
 
-Afegir al final:
+Añadir al final:
 
 ```text
 127.0.0.1 moodle.local
 ```
 
-Guardar els canvis.
+Guardar los cambios.
 
-Reiniciar Apache des del XAMPP Control Panel.
+### 8.3. Reiniciar Apache
 
-Ara Moodle hauria de ser accessible mitjançant:
+Volver a XAMPP:
 
-```text
-http://moodle.local/
-```
+1. Detener Apache.
+2. Iniciar Apache.
 
----
-
-## 7. Executar l'assistent d'instal·lació
-
-Obrir el navegador i accedir a:
-
-```text
-http://moodle.local/
-```
-
-### 7.1. Seleccionar l'idioma
-
-Seleccionar:
-
-```text
-Català (ca)
-```
-
-Prémer `Següent`.
-
-### 7.2. Configurar les rutes
-
-Introduir les dades següents:
-
-**Adreça web:**
+Ahora podremos acceder mediante:
 
 ```text
 http://moodle.local
 ```
 
-**Directori Moodle:**
+## 9. Instalar Moodle desde el navegador
+
+### 9.1. Abrir el instalador
+
+Acceder a:
 
 ```text
-C:\xampp\htdocs\moodle
+http://moodle.local
 ```
 
-**Directori de dades:**
+Debería aparecer el asistente de instalación de Moodle.
+
+Seleccionar el idioma:
 
 ```text
-C:\moodledata
+Català
 ```
 
-Comprovar que la carpeta de dades està fora de `htdocs`.
+o el idioma que deseemos utilizar.
 
-### 7.3. Seleccionar el controlador de base de dades
+### 9.2. Configurar las rutas
 
-Seleccionar:
+Introducir las siguientes rutas:
 
-```text
-MariaDB (native/mariadb)
-```
-
-Si no apareix, comprovar la configuració de PHP i les opcions disponibles de la versió instal·lada.
-
-### 7.4. Configurar la connexió a la base de dades
-
-Introduir les dades:
-
-| Camp | Valor |
+| Campo | Valor |
 |---|---|
-| Servidor | localhost |
-| Base de dades | moodle_db |
-| Usuari | root |
-| Contrasenya | La configurada a MySQL |
-| Prefix | mdl_ |
-| Port | 3306 |
+| Dirección web | http://moodle.local |
+| Directorio Moodle | C:\xampp\htdocs\moodle |
+| Directorio de datos | C:\moodledata |
 
-Si l'usuari root no té contrasenya, es pot deixar el camp buit en aquesta pràctica local.
+El directorio Moodle es la carpeta principal,
 
-Prémer `Següent`.
 
-### 7.5. Comprovar els requisits del servidor
-
-Moodle farà una comprovació automàtica.
-
-Comprovar:
-
-- Versió de PHP compatible.
-- Extensions obligatòries instal·lades.
-- Base de dades compatible.
-- Paràmetres PHP correctes.
-- Directori moodledata accessible.
-
-Tots els requisits obligatoris han d'aparèixer correctament.
-
-No s'han d'ignorar els errors obligatoris.
-
-### 7.6. Crear l'administrador
-
-Introduir les dades del compte administrador:
-
-- Nom d'usuari: admin.
-- Contrasenya: una contrasenya segura.
-- Nom i cognoms.
-- Correu electrònic.
-- País.
-- Zona horària.
-
-Guardar les credencials en un lloc segur.
-
-### 7.7. Configurar el lloc
-
-Exemple de configuració:
-
-| Camp | Valor |
-|---|---|
-| Nom complet | Aula Virtual de Pràctiques |
-| Nom curt | AULA |
-| País | Espanya |
-| Zona horària | Europe/Madrid |
-
-Prémer `Desa els canvis`.
-
-La instal·lació hauria d'haver finalitzat correctament.
-
----
-
-## 8. Comprovar que Moodle funciona
-
-### 8.1. Comprovar l'accés
-
-Accedir a:
-
-```text
-http://moodle.local/
-```
-
-Iniciar sessió amb el compte administrador.
-
-Comprovar que es pot accedir al tauler i a l'administració del lloc.
-
-### 8.2. Comprovar l'entorn del servidor
-
-Entrar a:
-
-```text
-Administració del lloc
-    → Servidor
-        → Entorn
-```
-
-Comprovar que no hi ha errors obligatoris.
-
-### 8.3. Comprovar la informació PHP
-
-Entrar a:
-
-```text
-Administració del lloc
-    → Servidor
-        → Informació PHP
-```
-
-Comprovar la versió de PHP i les extensions carregades.
-
-### 8.4. Comprovar les tasques programades
-
-Entrar a:
-
-```text
-Administració del lloc
-    → Servidor
-        → Tasques programades
-```
-
-Comprovar que les tasques no presenten errors importants.
-
-### 8.5. Fer proves pràctiques
-
-Realitzar les proves següents:
-
-- Iniciar sessió com a administrador.
-- Crear un curs.
-- Consultar els usuaris.
-- Pujar una imatge.
-- Pujar un document PDF.
-- Tancar la sessió.
-- Tornar a iniciar sessió.
-
-La pujada de fitxers és especialment important perquè permet comprovar que Moodle pot escriure a `moodledata`.
-
----
-
-## 9. Errors habituals i solucions
-
-### Error 1. Apache no s'inicia
-
-**Possible causa:** el port 80 està ocupat per un altre servei.
-
-Comprovar-ho des de CMD:
-
-```cmd
-netstat -ano | findstr :80
-```
-
-Identificar el procés que ocupa el port i tancar el servei conflictiu o configurar Apache perquè utilitzi un altre port.
-
-### Error 2. Extension intl missing
-
-**Causa:** l'extensió intl està desactivada.
-
-Solució al `php.ini`:
-
-```ini
-extension=intl
-```
-
-Guardar els canvis i reiniciar Apache.
-
-### Error 3. Database connection failed
-
-Possibles causes:
-
-- MySQL està aturat.
-- El nom de la base de dades és incorrecte.
-- L'usuari o la contrasenya són incorrectes.
-- La versió de la base de dades no és compatible.
-
-Solució:
-
-1. Comprovar que MySQL està en funcionament.
-2. Obrir phpMyAdmin.
-3. Comprovar que existeix `moodle_db`.
-4. Verificar les credencials.
-5. Comprovar la versió de MariaDB/MySQL.
-
-### Error 4. No es pot escriure a moodledata
-
-**Causa:** permisos insuficients.
-
-Solució:
-
-1. Comprovar que existeix `C:\moodledata`.
-2. Revisar els permisos de la carpeta.
-3. Comprovar que l'usuari que executa Apache pot escriure-hi.
-
-### Error 5. Pantalla blanca
-
-**Possible causa:** error PHP.
-
-Activar temporalment al `php.ini`:
-
-```ini
-display_errors = On
-log_errors = On
-error_reporting = E_ALL
-```
-
-Reiniciar Apache.
-
-Consultar el registre:
-
-```text
-C:\xampp\apache\logs\error.log
-```
-
-Quan es resolgui el problema, desactivar `display_errors`.
-
-### Error 6. Moodle no troba el directori public
-
-**Causa:** Apache no apunta al directori públic de Moodle 5.1.
-
-Comprovar que el VirtualHost utilitza:
-
-```apache
-DocumentRoot "C:/xampp/htdocs/moodle/public"
-```
-
-Reiniciar Apache.
-
-### Error 7. Error de versió de MariaDB
-
-**Causa:** el motor de base de dades no compleix els requisits de Moodle.
-
-Comprovar la versió:
-
-```sql
-SELECT VERSION();
-```
-
-Solució: instal·lar una versió compatible de MariaDB/MySQL o utilitzar una versió de Moodle adequada.
-
----
-
-## 10. Activar la depuració de Moodle
-
-Si apareix un error que no es pot identificar, es pot activar temporalment la depuració.
-
-Obrir:
-
-```text
-C:\xampp\htdocs\moodle\config.php
-```
-
-Afegir abans de la línia final `require_once`:
+## config.php (versió anonimitzada)
 
 ```php
-@error_reporting(E_ALL);
-@ini_set('display_errors', '1');
-
-$CFG->debug = E_ALL;
-$CFG->debugdisplay = 1;
-```
-
-Això permet veure informació detallada dels errors.
-
-Quan s'hagi solucionat el problema, desactivar la visualització d'errors i retirar les línies temporals de depuració.
-
----
-
-## 11. Revisar el fitxer config.php
-
-Quan finalitza la instal·lació, Moodle genera automàticament:
-
-```text
-C:\xampp\htdocs\moodle\config.php
-```
-
-Aquest fitxer conté les dades de configuració de Moodle.
-
-Exemple orientatiu:
-
-```php
-<?php
+<?php  // Moodle configuration file
 
 unset($CFG);
-
 global $CFG;
-
 $CFG = new stdClass();
 
 $CFG->dbtype    = 'mariadb';
 $CFG->dblibrary = 'native';
 $CFG->dbhost    = 'localhost';
 $CFG->dbname    = 'moodle_db';
-$CFG->dbuser    = 'USUARI_PRIVAT';
-$CFG->dbpass    = 'CONTRASENYA_PRIVADA';
-
+$CFG->dbuser    = 'XXXXX';
+$CFG->dbpass    = 'XXXXX';
 $CFG->prefix    = 'mdl_';
+$CFG->dboptions = array (
+  'dbpersist' => 0,
+  'dbport' => '',
+  'dbsocket' => '',
+  'dbcollation' => 'utf8mb4_unicode_ci',
+);
 
-$CFG->wwwroot   = 'http://moodle.local';
-$CFG->dataroot  = 'C:\\moodledata';
-
+$CFG->wwwroot   = 'http://localhost/moodle';
+$CFG->dataroot  = 'C:\\xampp\\moodledata';
 $CFG->admin     = 'admin';
 
+$CFG->directorypermissions = 0777;
+
 require_once(__DIR__ . '/lib/setup.php');
+
+// There is no php closing tag in this file,
+// it is intentional because it prevents trailing whitespace problems!
+
 ```
 
-**Important:** aquest codi és un exemple per documentar la pràctica. No s'ha de substituir el `config.php` real per aquest exemple.
-
-### 11.1. Preparar una còpia sanejada
-
-Per guardar-lo a Obsidian, eliminar o substituir:
-
-- Contrasenyes.
-- Claus secretes.
-- Credencials.
-- Qualsevol altra dada sensible.
-
-Exemple:
-
-```php
-$CFG->dbhost = 'localhost';
-$CFG->dbname = 'moodle_db';
-$CFG->dbuser = 'USUARI_OCULT';
-$CFG->dbpass = '********';
-
-$CFG->wwwroot = 'http://moodle.local';
-$CFG->dataroot = 'C:\\moodledata';
-```
-
-No publicar mai el fitxer `config.php` original.
-
----
-
-## 12. Documentar la pràctica a Obsidian
-
-Crear una carpeta:
-
-```text
-Instal·lació Moodle XAMPP/
-```
-
-Estructura recomanada:
-
-```text
-Instal·lació Moodle XAMPP/
-│
-├── 01 - Introducció.md
-├── 02 - Configuració PHP.md
-├── 03 - Base de dades.md
-├── 04 - Moodledata.md
-├── 05 - Instal·lació Moodle.md
-├── 06 - Configuració final.md
-├── 07 - Proves i verificacions.md
-├── 08 - Errors i solucions.md
-├── 09 - config.php sanejat.md
-│
-└── Captures/
-    ├── 01 - XAMPP.png
-    ├── 02 - php.ini.png
-    ├── 03 - phpinfo.png
-    ├── 04 - phpMyAdmin.png
-    ├── 05 - moodledata.png
-    ├── 06 - Carpetes Moodle.png
-    ├── 07 - Instal·lador.png
-    ├── 08 - Requisits Moodle.png
-    ├── 09 - Moodle principal.png
-    └── 10 - Prova PDF.png
-```
-
-### 12.1. Captures que cal guardar
-
-- XAMPP amb Apache i MySQL en funcionament.
-- `php.ini` amb les extensions activades.
-- `phpinfo()` mostrant PHP 8.2.
-- phpMyAdmin amb la base de dades creada.
-- Carpeta `moodledata` fora de `htdocs`.
-- Carpeta Moodle amb el directori `public`.
-- Assistent d'instal·lació.
-- Comprovació de requisits.
-- Moodle amb sessió iniciada.
-- Pujada correcta d'un PDF.
-- Còpia sanejada de `config.php`.
-
-### 12.2. Plantilla per registrar errors
-
-Per cada error que aparegui, documentar:
-
-```markdown
-## Error: [Nom de l'error]
-
-### Descripció
-Què ha passat?
-
-### Missatge d'error
-Copiar el missatge exacte.
-
-### Causa
-Quin era el problema?
-
-### Solució
-Quins passos s'han seguit?
-
-### Resultat
-S'ha solucionat correctament?
-
-### Captura
-[Afegir captura de pantalla]
-```
-
----
-
-## 15. Documentació oficial
-
-- [Web oficial de XAMPP](https://www.apachefriends.org/)
-- [Descàrrega oficial de Moodle](https://download.moodle.org/releases/supported/)
-- [Documentació de Moodle](https://docs.moodle.org/)
-- [Requisits de Moodle 5.1](https://moodledev.io/general/releases/5.1)
-- [Instal·lació de Moodle](https://docs.moodle.org/501/en/Install)
-- [Documentació de PHP](https://www.php.net/manual/en/ini.core.php)
-
-
-## config.php (versió anonimitzada)
-
-```php
-[enganxa aquí el teu config.php un cop generat per l'assistent --
-substitueix qualsevol valor sensible per XXXX si no és buit]
-```
-
-![[moodle-admin-sense-avisos.png]]
+![[Pasted image 20261123104039.png]]
 
 > [!WARNING] Error trobat durant la instal·lació
-> **Símptoma:** [descriu l'error, o escriu "cap error"]
+> **Símptoma:** [He tingut problemes ]
 > **Causa:** [per què passa, si n'hi ha]
 > **Solució aplicada:** [què has fet exactament]
