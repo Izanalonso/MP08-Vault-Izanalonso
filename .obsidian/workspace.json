@@ -48,9 +48,23 @@
               "icon": "lucide-file",
               "title": "A9 Introducció dels LMS"
             }
+          },
+          {
+            "id": "56ab976b81d28d97",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Instal·la sistemes de gestió RA2/Instalació de Moodle sobre XAMPP/A10 Instalació de Moodle sobre XAMPP.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "A10 Instalació de Moodle sobre XAMPP"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -202,7 +216,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Instal·la sistemes de gestió RA2/A9 Introducció dels LMS/A9 Introducció dels LMS.md",
+                "file": "Instal·la sistemes de gestió RA2/Instalació de Moodle sobre XAMPP/A10 Instalació de Moodle sobre XAMPP.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -240,11 +254,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "2b5fd2b03719dbae",
+  "active": "56ab976b81d28d97",
   "lastOpenFiles": [
+    "Instal·la sistemes de gestió RA2/A9 Introducció dels LMS/A9 Introducció dels LMS.md",
+    "Instal·la sistemes de gestió RA2/Instalació de Moodle sobre XAMPP/A10 Instalació de Moodle sobre XAMPP.md",
+    "Instal·la sistemes de gestió RA2/Instalació de Moodle sobre XAMPP",
     "Instal·la sistemes de gestió RA2/A9 Introducció dels LMS",
     "enllaç.md",
-    "Instal·la sistemes de gestió RA2/A9 Introducció dels LMS/A9 Introducció dels LMS.md",
     "Instal·la gestors de continguts RA1/Instal·ació Wordpress sobre XAMPP/ACTIVITAR RA4.md",
     "Instal·la sistemes de gestió RA2",
     "Captures",
@@ -274,8 +290,6 @@
     "Prompt IA RA3.md",
     "Captures.md",
     "01-RA1-GestorsContinguts/A3-XAMPP/instal·lacio-xampp.md",
-    "01-RA1-GestorsContinguts/A3-XAMPP",
-    "01-RA1-GestorsContinguts",
     "README.md"
   ]
 }
