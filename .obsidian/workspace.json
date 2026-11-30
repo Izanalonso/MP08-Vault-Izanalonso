@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "06-Diari-Aprenentatge/Diari aprenentatge 23-11-26.md",
+                "file": "02-RA2-LMS-Moodle/A11 Configuració de Moodle/A11 Configuració de Moodle.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Diari aprenentatge 23-11-26"
+              "title": "A11 Configuració de Moodle"
             }
           }
         ],
@@ -230,7 +230,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "06-Diari-Aprenentatge/Diari aprenentatge 23-11-26.md",
+                "file": "02-RA2-LMS-Moodle/A11 Configuració de Moodle/A11 Configuració de Moodle.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -268,21 +268,37 @@
       "bases:Create new base": false
     }
   },
-  "active": "2b5fd2b03719dbae",
+  "active": "762b9393e758c3b4",
   "lastOpenFiles": [
-    "06-Diari-Aprenentatge/Diari aprenentatge 28-9-26.md",
+    "Captures/Captures XAMPP/Imatge Server Checks.png",
+    "Captures/Captures Moodle/Tasca-configuracio.png",
+    "Captures/Captures Moodle/forum-primera-discussio.png",
+    "Captures/Captures Moodle/arxiu-visible.png",
+    "Captures/Screenshot 2026-11-05 090946.md",
+    "Captures/Captures XAMPP/Pasted image 20261007121413.png",
+    "Captures/Captures XAMPP/Pasted image 20261105090545.png",
+    "Captures/Captures XAMPP/Pasted image 20261105090649.png",
+    "Captures/Captures WordPress/Screenshot 2026-11-05 090749.png",
+    "Captures/Captures WordPress/Screenshot 2026-11-05 090946.png",
+    "Captures/Captures WordPress/Screenshot 2026-11-05 091605.png",
+    "Captures/Captures XAMPP/Captura de pantalla 2026-10-07 132646.png",
+    "Captures/Captures Moodle",
+    "Captures/Captures WordPress",
+    "Captures/Captures XAMPP",
+    "02-RA2-LMS-Moodle/A11 Configuració de Moodle/A11 Configuració de Moodle.md",
+    "02-RA2-LMS-Moodle/A9 Introducció dels LMS/A9 Introducció dels LMS.md",
+    "02-RA2-LMS-Moodle/A11 Configuració de Moodle",
     "06-Diari-Aprenentatge/Diari aprenentatge 23-11-26.md",
+    "06-Diari-Aprenentatge/Diari aprenentatge 28-9-26.md",
     "06-Diari-Aprenentatge/Diari aprenentatge 14-10-2026.md",
     "06-Diari-Aprenentatge/Diari aprenentatge 10-11-26.md",
     "06-Diari-Aprenentatge/Diari aprenentatge 8-10-26.md",
     "06-Diari-Aprenentatge/Diari aprenentatge 5-11-26.md",
     "README.md",
     "01-RA1-GestorsContinguts/Instal·ació Wordpress sobre XAMPP/ACTIVITAR RA4.md",
-    "02-RA2-LMS-Moodle/A9 Introducció dels LMS/A9 Introducció dels LMS.md",
     "01-RA1-GestorsContinguts/A2 Conceptes Bàsics/A2 Activitats.md",
     "06-Diari-Aprenentatge",
     "02-RA2-LMS-Moodle/Instalació de Moodle sobre XAMPP/A10 Instalació de Moodle sobre XAMPP.md",
-    "Captures/Imatge Server Checks.png",
     "02-RA2-LMS-Moodle/Instalació de Moodle sobre XAMPP",
     "02-RA2-LMS-Moodle/A9 Introducció dels LMS",
     "enllaç.md",
@@ -291,22 +307,8 @@
     "Captura de.md",
     "01-RA1-GestorsContinguts/Personalització de WordPress",
     "01-RA1-GestorsContinguts/Instalació XAMPP/ACTIVITAT RA3.md",
-    "01-RA1-GestorsContinguts/Instal·ació Wordpress sobre XAMPP",
-    "01-RA1-GestorsContinguts/Instalació XAMPP",
-    "01-RA1-GestorsContinguts/A2 Conceptes Bàsics",
     "Untitled/Untitled.md",
-    "Untitled 1",
     "01-RA1-GestorsContinguts/Personalització de WordPress/ACTIVITAT A5.md",
-    "Captures/Screenshot 2026-11-05 091605.png",
-    "Captures/Screenshot 2026-11-05 090946.png",
-    "Captures/Screenshot 2026-11-05 090946.md",
-    "Captures/Screenshot 2026-11-05 090749.png",
-    "Captures/Pasted image 20261105090649.png",
-    "Captures/Pasted image 20261105090545.png",
-    "Captures/Captura de pantalla 2026-10-07 132108.png",
-    "Captures/Captura de pantalla 2026-10-07 132235.png",
-    "Captures/Captura de pantalla 2026-10-07 132343.png",
-    "Captures/Captura de pantalla 2026-10-07 132425.png",
     "Prompt IA RA3.md",
     "Captures.md",
     "01-RA1-GestorsContinguts/A3-XAMPP/instal·lacio-xampp.md"
