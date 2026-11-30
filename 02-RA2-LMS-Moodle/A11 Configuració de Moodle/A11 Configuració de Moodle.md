@@ -38,13 +38,29 @@ status: completat
 ## Bloc personalitzat HTML
 
 > [!QUOTE] Prompt utilitzat (si has fet servir IA)
-> [enganxa aquí el prompt, o escriu "No he fet servir IA, l'he escrit jo"]
+>Actua com expert en Moodle y Codi, vull crear un bloc personalitzat per al meu curs de Moodle, que es diu MP08 - Prova de Continguts. Em pots fer un codi HTML senzill i amb un disseny bonic? Vull que estigui en català i que tingui un missatge de benvinguda, una petita explicació del curs i alguns recordatoris sobre les activitats, les dates de lliurament i el fòrum de dubtes. M'agradaria que tingués colors suaus i que fos fàcil de llegir.
 
 ```html
-[enganxa aquí el codi HTML final que fas servir al bloc]
+<div style="background-color:#eaf2f8; padding:15px; border-radius:10px; border-left:5px solid #2874a6; font-family:Arial,sans-serif;">
+    <h3 style="color:#1b4f72;">Benvinguts al curs!</h3>
+
+    <p>Benvinguts a l'espai virtual d'aprenentatge del curs <strong>MP08 - Prova de Continguts</strong>.</p>
+
+    <p>En aquest espai trobareu els materials, les activitats i els recursos necessaris per seguir el curs.</p>
+
+    <h4 style="color:#2874a6;">Recordeu:</h4>
+    <ul>
+        <li>Reviseu les activitats i les dates de lliurament.</li>
+        <li>Consulteu el fòrum per resoldre els vostres dubtes.</li>
+        <li>Entregueu les activitats dins del termini establert.</li>
+    </ul>
+
+    <p style="text-align:center; color:#1b4f72;"><strong>Bon curs i bona feina!</strong></p>
+</div>
 ```
 
 > [!TIP] Reflexió
-> [Si has fet servir IA: ha funcionat el codi tal qual, o has hagut
-> d'ajustar-lo perquè Moodle el renderitzés bé? Què has après sobre
-> les limitacions d'HTML/CSS dins d'un bloc de Moodle?]
+> He utilitzat ChatGPT per crear el codi HTML del bloc personalitzat. El codi ha funcionat correctament a Moodle i he pogut afegir-lo sense haver de fer grans modificacions.
+> 
+> He après que Moodle permet personalitzar els blocs amb HTML i CSS, però que no tots els elements o estils es mostren sempre de la mateixa manera. Per això, és important utilitzar un codi senzill i comprovar com queda un cop guardat dins del cur
+
