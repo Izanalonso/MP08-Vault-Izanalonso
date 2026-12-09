@@ -92,7 +92,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -244,7 +244,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "06-Diari-Aprenentatge/Diari aprenentatge 28-9-26 A2.md",
+                "file": "02-RA2-LMS-Moodle/A11 Configuració de Moodle/A11 Configuració de Moodle.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -282,10 +282,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "06c4456f6677af33",
+  "active": "762b9393e758c3b4",
   "lastOpenFiles": [
-    "06-Diari-Aprenentatge/Diari aprenentatge 30-11-26 A11.md",
     "06-Diari-Aprenentatge/Diari aprenentatge 28-9-26 A2.md",
+    "06-Diari-Aprenentatge/Diari aprenentatge 30-11-26 A11.md",
     "06-Diari-Aprenentatge/Diari aprenentatge 8-10-26 A3.md",
     "06-Diari-Aprenentatge/Diari aprenentatge 14-10-2026 A4.md",
     "06-Diari-Aprenentatge/Diari aprenentatge 5-11-26 A5.md",
