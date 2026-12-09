@@ -44,13 +44,17 @@ joel.vidal,Smx@2024!,Joel,Vidal Camps,joel.vidal@fp-smx.local,MP08-AW-2425,stude
 
 ![[A12_Izan_Alonso_usuaris-importats.png|700]]
 
-![[A12_Izan_Alonso_GrupA_Estudiants 1.png]]
+![[A12_Izan_Alonso_GrupA_Estudiants.png]]
 
 ## Verificació de permisos (compte estudiant)
 
-[copia aquí la taula de la secció 7, ja omplerta amb els resultats
-reals de la teva prova en incògnit]
+| Pot fer-ho un Estudiant? | Resultat real |
+|---|---|
+| **Veure el contingut del curs on està matriculat** | **Sí.** Des de «My courses» entra a MP08 - Prova de Continguts i veu les seccions i els recursos. |
+| **Veure altres cursos de Moodle on NO està matriculat** | **No.** No pot entrar al contingut d'un curs on no està matriculat. |
+| **Accedir a Administración del sitio** | **No.** No apareix el menú «Site administration» i, si escriu /admin a la URL, Moodle mostra un missatge de permisos. |
+| **Editar el contingut del curs (afegir/eliminar recursos)** | **No.** No apareix l'interruptor «Edit mode» ni cap opció per afegir o eliminar recursos. |
+| **Lliurar la tasca creada a l'activitat anterior** | **Sí.** A la tasca apareix el botó «Add submission» i pot pujar el lliurament. |
 
 > [!TIP] Reflexió
-> [Hi ha hagut cap sorpresa en la verificació? El CSV que et va donar
-> la IA funcionava tal qual, o vas haver de corregir algun camp?]
+> La veritat és que em pensava que el CSV donaria més problemes, però va funcionar a la primera: Moodle va crear els 5 estudiants i els va matricular al curs sense cap error. Lo únic que havia de vigilar era el nom curt del curs, perquè si no coincideix exactament, Moodle no els matricula, així que li ho vaig posar tal qual al prompt. 
